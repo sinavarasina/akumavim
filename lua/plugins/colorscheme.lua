@@ -1,9 +1,13 @@
--- lua/plugins/colorschemes.lua
+-- lua/plugins/colorscheme.lua
 
 return {
     {
         "nyoom-engineering/oxocarbon.nvim",
-        enabled = true,
+        lazy = false,
+        priority = 1000,
+        config = function()
+            vim.cmd.colorscheme("oxocarbon")
+        end,
     },
     {
         "doki-theme/doki-theme-vim",
